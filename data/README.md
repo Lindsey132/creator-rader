@@ -1,6 +1,6 @@
 # 博主数据说明 Creator data guide
 
-最近更新 Last updated: 2026-11-27
+最近更新 Last updated: 2026-11-28
 
 每个类别一张表，点链接打开（GitHub 会显示成表格，也可以下载后用 Excel 打开）。
 One table per category. Click to open; GitHub shows it as a table, or download it for Excel.
@@ -11,7 +11,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: tech review, best tech gadgets, tech unboxing
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000；视频通常 ≥8 分钟 typical video ≥8 min
-- 共 120 位博主，其中 61 位来自 US（排在最前），63 位有公开邮箱 / 120 creators, 61 from US (listed first), 63 with a public email
+- 共 123 位博主，其中 62 位来自 US（排在最前），64 位有公开邮箱 / 123 creators, 62 from US (listed first), 64 with a public email
 
 ## [音箱 / 耳机 Speakers & audio](audio.csv)
 
@@ -19,7 +19,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: bluetooth speaker review, earbuds review, headphones review
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000
-- 共 263 位博主，其中 88 位来自 US（排在最前），125 位有公开邮箱 / 263 creators, 88 from US (listed first), 125 with a public email
+- 共 267 位博主，其中 91 位来自 US（排在最前），129 位有公开邮箱 / 267 creators, 91 from US (listed first), 129 with a public email
 
 ## [3D 打印 / 创客 3D printing & maker](maker.csv)
 
@@ -27,7 +27,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: 3d printer review, laser engraver review, 3d printing projects
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000
-- 共 253 位博主，其中 142 位来自 US（排在最前），95 位有公开邮箱 / 253 creators, 142 from US (listed first), 95 with a public email
+- 共 256 位博主，其中 143 位来自 US（排在最前），96 位有公开邮箱 / 256 creators, 143 from US (listed first), 96 with a public email
 
 ## [影像 / 拍摄设备 Cameras & creator gear](creator-gear.csv)
 
@@ -35,7 +35,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: action camera review, wireless microphone review, filmmaking gear
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000
-- 共 506 位博主，其中 177 位来自 US（排在最前），230 位有公开邮箱 / 506 creators, 177 from US (listed first), 230 with a public email
+- 共 513 位博主，其中 180 位来自 US（排在最前），232 位有公开邮箱 / 513 creators, 180 from US (listed first), 232 with a public email
 
 ## [便携储能 / 户外 Portable power & outdoor tech](power-outdoor.csv)
 
@@ -43,7 +43,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: portable power station review, solar generator review, camping tech gear
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000
-- 共 157 位博主，其中 96 位来自 US（排在最前），75 位有公开邮箱 / 157 creators, 96 from US (listed first), 75 with a public email
+- 共 161 位博主，其中 98 位来自 US（排在最前），76 位有公开邮箱 / 161 creators, 98 from US (listed first), 76 with a public email
 
 ## [智能家居 Smart home](smart-home.csv)
 
@@ -51,7 +51,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: smart home review, robot vacuum review, smart lighting setup
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000
-- 共 159 位博主，其中 91 位来自 US（排在最前），66 位有公开邮箱 / 159 creators, 91 from US (listed first), 66 with a public email
+- 共 164 位博主，其中 94 位来自 US（排在最前），71 位有公开邮箱 / 164 creators, 94 from US (listed first), 71 with a public email
 
 ## [电脑 / 配件 / 桌面 PC, accessories & desk setup](pc-accessories.csv)
 
@@ -59,7 +59,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: desk setup, mini pc review, usb c charger review
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000
-- 共 352 位博主，其中 151 位来自 US（排在最前），188 位有公开邮箱 / 352 creators, 151 from US (listed first), 188 with a public email
+- 共 359 位博主，其中 155 位来自 US（排在最前），192 位有公开邮箱 / 359 creators, 155 from US (listed first), 192 with a public email
 
 ## [游戏外设 Gaming peripherals](gaming.csv)
 
@@ -67,7 +67,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: game controller review, retro handheld review, gaming setup
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000
-- 共 382 位博主，其中 190 位来自 US（排在最前），185 位有公开邮箱 / 382 creators, 190 from US (listed first), 185 with a public email
+- 共 388 位博主，其中 192 位来自 US（排在最前），188 位有公开邮箱 / 388 creators, 192 from US (listed first), 188 with a public email
 
 ## 各列说明 Columns
 
