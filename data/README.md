@@ -1,6 +1,6 @@
 # 博主数据说明 Creator data guide
 
-最近更新 Last updated: 2026-12-15
+最近更新 Last updated: 2026-12-16
 
 每个类别一张表，点链接打开（GitHub 会显示成表格，也可以下载后用 Excel 打开）。
 One table per category. Click to open; GitHub shows it as a table, or download it for Excel.
@@ -11,7 +11,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: tech review, best tech gadgets, tech unboxing
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000；视频通常 ≥8 分钟 typical video ≥8 min
-- 共 162 位博主，其中 82 位来自 US（排在最前），82 位有公开邮箱 / 162 creators, 82 from US (listed first), 82 with a public email
+- 共 164 位博主，其中 84 位来自 US（排在最前），82 位有公开邮箱 / 164 creators, 84 from US (listed first), 82 with a public email
 
 ## [音箱 / 耳机 Speakers & audio](audio.csv)
 
@@ -19,7 +19,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: bluetooth speaker review, earbuds review, headphones review
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000
-- 共 308 位博主，其中 107 位来自 US（排在最前），151 位有公开邮箱 / 308 creators, 107 from US (listed first), 151 with a public email
+- 共 308 位博主，其中 107 位来自 US（排在最前），150 位有公开邮箱 / 308 creators, 107 from US (listed first), 150 with a public email
 
 ## [3D 打印 / 创客 3D printing & maker](maker.csv)
 
@@ -35,7 +35,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: action camera review, wireless microphone review, filmmaking gear
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000
-- 共 622 位博主，其中 225 位来自 US（排在最前），279 位有公开邮箱 / 622 creators, 225 from US (listed first), 279 with a public email
+- 共 626 位博主，其中 227 位来自 US（排在最前），280 位有公开邮箱 / 626 creators, 227 from US (listed first), 280 with a public email
 
 ## [便携储能 / 户外 Portable power & outdoor tech](power-outdoor.csv)
 
@@ -43,7 +43,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: portable power station review, solar generator review, camping tech gear
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000
-- 共 194 位博主，其中 117 位来自 US（排在最前），93 位有公开邮箱 / 194 creators, 117 from US (listed first), 93 with a public email
+- 共 196 位博主，其中 119 位来自 US（排在最前），93 位有公开邮箱 / 196 creators, 119 from US (listed first), 93 with a public email
 
 ## [智能家居 Smart home](smart-home.csv)
 
@@ -51,7 +51,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: smart home review, robot vacuum review, smart lighting setup
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000
-- 共 191 位博主，其中 109 位来自 US（排在最前），84 位有公开邮箱 / 191 creators, 109 from US (listed first), 84 with a public email
+- 共 194 位博主，其中 112 位来自 US（排在最前），85 位有公开邮箱 / 194 creators, 112 from US (listed first), 85 with a public email
 
 ## [电脑 / 配件 / 桌面 PC, accessories & desk setup](pc-accessories.csv)
 
@@ -59,7 +59,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: desk setup, mini pc review, usb c charger review
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000
-- 共 428 位博主，其中 184 位来自 US（排在最前），228 位有公开邮箱 / 428 creators, 184 from US (listed first), 228 with a public email
+- 共 430 位博主，其中 186 位来自 US（排在最前），230 位有公开邮箱 / 430 creators, 186 from US (listed first), 230 with a public email
 
 ## [游戏外设 Gaming peripherals](gaming.csv)
 
@@ -67,7 +67,7 @@ One table per category. Click to open; GitHub shows it as a table, or download i
 
 - 搜索词 Keywords: game controller review, retro handheld review, gaming setup
 - 条件 Criteria: 粉丝 Subs 5,000–1,000,000
-- 共 472 位博主，其中 234 位来自 US（排在最前），235 位有公开邮箱 / 472 creators, 234 from US (listed first), 235 with a public email
+- 共 474 位博主，其中 236 位来自 US（排在最前），236 位有公开邮箱 / 474 creators, 236 from US (listed first), 236 with a public email
 
 ## 各列说明 Columns
 
